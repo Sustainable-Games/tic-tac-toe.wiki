@@ -1,0 +1,3 @@
+Welcome to the tic-tac-toe wiki!
+
+I was inspired to create this tic-tac-toe game as an exercise in creating a simple web-based game using a minimax decision tree for the computer AI. Tic-tac-toe is a boring game, but it is simple enough to completely map the decision tree. This was also a good way to experiment with creating an interactive playing board that I could use for some more complex board games I've been wanting to work on (like Konane).
